@@ -1,0 +1,22 @@
+input:
+  s3:
+    endpoint: https://s3.dornseif.cloud
+    region: garage
+    bucket: obst-pdfs
+    # access_key: GK4b4f7e5fe4ebb3d8230b4a3c
+    # secret_key:
+public_base_url: https://obst-pdfs.23.nu
+
+# output.local: lokaler Dateipfad für die Root-Indexseite (einzelne Datei)
+# output.s3: S3-Ziel für Upload (Credentials aus AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY)
+# output.cache: ETag-basierter YAML-Cache für PDF-Metadaten
+# output.password_question / password_answer: wenn beide gesetzt, Passwortschutz; sonst sofort Links sichtbar
+output:
+  local: ./index.html
+  # cache: bucket-index-cache.yaml  # Default: gleiches Verz. wie local
+  password_question: "Wie ist der Nachname des Mannes, der den Öschberg-Schnitt nach Deutschland gebracht hat?"
+  password_answer: "Palmer"
+  s3:
+    endpoint: https://s3.dornseif.cloud
+    region: garage
+    bucket: obst-pdfs
